@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Dependencies / tooling
+node_modules/
+.wrangler/
+
+# Logs
+*.log
